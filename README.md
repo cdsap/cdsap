@@ -6,7 +6,6 @@
   <a href="https://github.com/cdsap?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/projects-build%20tooling-2563eb?style=for-the-badge"></a>
   <a href="https://dev.to/cdsap"><img alt="DEV articles" src="https://img.shields.io/badge/articles-DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"></a>
   <a href="https://github.com/cdsap?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/cdsap?style=for-the-badge&logo=github&label=followers"></a>
-  <a href="https://github.com/cdsap"><img alt="GitHub profile views" src="https://komarev.com/ghpvc/?username=cdsap&style=for-the-badge&color=14b8a6"></a>
 </p>
 
 ## Developer productivity and build systems
