@@ -31,7 +31,6 @@ I am Inaki Villar, working at [Develocity](https://develocity.ai/). I build tool
 | --- | --- |
 | [daemonitor](https://github.com/cdsap/daemonitor) | Local desktop view into Gradle daemon activity, process state, and build history. |
 | [Drishvada](https://drishvada.com/) | Independent digests of AI, engineering, and software talks, highlighting key ideas, context, and practical details. |
-| [VideoSignal](https://thevideosignal.web.app/) | AI workflow for processing video transcripts and turning them into useful signals. |
 | [Telltale results](https://cdsap.github.io/Telltale/) | Automated experimentation results for comparing Gradle build behavior across variants. |
 
 ## Toolbelt
@@ -54,13 +53,14 @@ I am Inaki Villar, working at [Develocity](https://develocity.ai/). I build tool
 | Process telemetry | [InfoGradleProcess](https://github.com/cdsap/InfoGradleProcess), [InfoKotlinProcess](https://github.com/cdsap/InfoKotlinProcess), [build-process-watcher](https://github.com/cdsap/build-process-watcher), [daemonitor](https://github.com/cdsap/daemonitor) |
 | Artifact and memory reports | [AndroidArtifactsSizeReport](https://github.com/cdsap/AndroidArtifactsSizeReport), [GCReport](https://github.com/cdsap/GCReport), [R8Booster](https://github.com/cdsap/R8Booster) |
 | Build graph analysis | [ProjectGraphMetrics](https://github.com/cdsap/ProjectGraphMetrics), [ProjectGenerator](https://github.com/cdsap/ProjectGenerator), [CompareScans](https://github.com/cdsap/CompareScans) |
-| Test and runtime tooling | [PaparazziTestDistributionExtension](https://github.com/cdsap/PaparazziTestDistributionExtension), [VideoSignal](https://thevideosignal.web.app/) |
+| Test tooling | [PaparazziTestDistributionExtension](https://github.com/cdsap/PaparazziTestDistributionExtension) |
 | Experimentation | [Telltale](https://github.com/cdsap/Telltale), [Bagan](https://github.com/cdsap/Bagan) |
 
 ## Current themes
 
 - Making CI resource usage visible while the build is still running.
-- Surfacing local daemon, agent, and video-derived signals for faster debugging.
+- Surfacing local daemon and agent activity for faster debugging.
+- Making AI, engineering, and software talks easier to explore through Drishvada digests.
 - Comparing build behavior across branches, cache modes, Gradle versions, and project shapes.
 - Turning Develocity and Build Scan data into actionable reports.
 - Building small Gradle plugins that expose hidden build-system costs.
@@ -77,6 +77,20 @@ I am Inaki Villar, working at [Develocity](https://develocity.ai/). I build tool
 
 <p align="center">
   <a href="https://dev.to/cdsap">Read more on DEV</a>
+</p>
+
+## Latest Telltale experiments
+
+| Date | Experiment |
+| --- | --- |
+| Dec 21, 2026 | [Gradle 9.9.4 vs 9.9.3](https://cdsap.github.io/Telltale/experiments/run-50712323328-caching-attempt-1/) |
+| Dec 2, 2026 | [Kotlin 2.5.0 vs 2.4.21](https://cdsap.github.io/Telltale/experiments/run-46905403642-caching-attempt-1/) |
+| Nov 28, 2026 | [AGP 9.5.3 vs 9.5.2](https://cdsap.github.io/Telltale/experiments/run-46087746152-caching-attempt-1/) |
+| Nov 28, 2026 | [Gradle 9.9.3 vs 9.9.2](https://cdsap.github.io/Telltale/experiments/run-46157637776-caching-attempt-1/) |
+| Nov 20, 2026 | [AGP 9.5.2 vs 9.5.1](https://cdsap.github.io/Telltale/experiments/run-44795987343-caching-attempt-2/) |
+
+<p align="center">
+  <a href="https://cdsap.github.io/Telltale/">Explore all Telltale experiments</a>
 </p>
 
 ## GitHub activity
