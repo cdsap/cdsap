@@ -30,6 +30,7 @@ I am Inaki Villar, working at [Develocity](https://develocity.ai/). I build tool
 | Project | Focus |
 | --- | --- |
 | [daemonitor](https://github.com/cdsap/daemonitor) | Local desktop view into Gradle daemon activity, process state, and build history. |
+| [Drishvada](https://drishvada.com/) | Independent digests of AI, engineering, and software talks, highlighting key ideas, context, and practical details. |
 | [VideoSignal](https://thevideosignal.web.app/) | AI workflow for processing video transcripts and turning them into useful signals. |
 | [Telltale results](https://cdsap.github.io/Telltale/) | Automated experimentation results for comparing Gradle build behavior across variants. |
 
@@ -68,11 +69,11 @@ I am Inaki Villar, working at [Develocity](https://develocity.ai/). I build tool
 
 | Date | Article |
 | --- | --- |
+| Dec 18, 2026 | [Remote Development Agents and the Double Build Tax](https://dev.to/cdsap/remote-development-agents-and-the-double-build-tax-3i09) |
+| Nov 28, 2026 | [Experimenting with Tabular Foundation Models for Gradle Builds](https://dev.to/cdsap/experimenting-with-tabular-foundation-models-for-gradle-builds-1120) |
+| Oct 17, 2026 | [The Extra Kotlin Daemon. Again](https://dev.to/cdsap/the-extra-kotlin-daemon-again-9pj) |
 | Apr 1, 2026 | [ImNotOkay, a GC experiment for Android CI builds](https://dev.to/cdsap/imnotokay-a-gc-experiment-for-android-ci-builds-489o) |
 | Mar 28, 2026 | [Using RSS to Understand Memory Pressure in CI Builds](https://dev.to/cdsap/using-rss-to-understand-memory-pressure-in-ci-builds-1358) |
-| Dec 30, 2025 | [What Happens When You Kill the Kotlin Daemon Before R8?](https://dev.to/cdsap/what-happens-when-you-kill-the-kotlin-daemon-before-r8-el7) |
-| Aug 23, 2025 | [Gradle Learning Day: Reinforcement Learning for Build Optimization](https://dev.to/cdsap/gradle-learning-day-reinforcement-learning-for-build-optimization-2oh7) |
-| Jun 23, 2025 | [Results After 3 Months of Android Gradle Build Experiments with Telltale](https://dev.to/cdsap/results-after-3-months-of-android-gradle-build-experiments-with-telltale-4b7l) |
 
 <p align="center">
   <a href="https://dev.to/cdsap">Read more on DEV</a>
